@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),o=r(d[2]);function c(){const{code:c}=(0,t.useLocalSearchParams)();return(0,o.jsx)(n.JoinScreen,{initialCode:c?.toUpperCase(),onBack:()=>t.router.back()})}},771,[1333,1421,6]);

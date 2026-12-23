@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="sv" data-language-name="Svenska">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Integritetspolicy – Kubi</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="assets/languages.js"></script>
+    <link rel="alternate" hreflang="en" href="privacy.html" />
+    <link rel="alternate" hreflang="ro" href="confidentialitate.html" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="inner">
+        <a href="./">Kubi</a>
+        <nav aria-label="Språk" data-versions="privacy">
+          <a href="privacy.html" lang="en">English</a> ·
+          <a href="confidentialitate.html" lang="ro">Română</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <h1>Integritetspolicy</h1>
+      <p class="muted">Gäller från 2026-12-22 · Version 1.3 (barnläge)</p>
+
+      <div class="card">
+        <strong>Kort sagt:</strong> Du behöver inget konto, ingen e-post och inget telefonnummer för
+        att spela. Vi sparar bara det som behövs för att spelet ska fungera, raderar spelrundor
+        efter 24 timmar, lagrar aldrig chatten och skickar statistik bara om du säger ja. Du kan
+        exportera och radera all din data direkt i appen.
+      </div>
+
+      <h2 id="ansvarig">1. Vem ansvarar för dina uppgifter?</h2>
+      <p>
+        Personuppgiftsansvarig är Tudor Grigoriu (enskild näringsidkare, Växjö), som utvecklar Kubi.
+        Postadress lämnas på begäran. Kontakt:
+        <a href="mailto:info@nytta-ai.se">info@nytta-ai.se</a>.
+      </p>
+
+      <h2 id="uppgifter">2. Vilka uppgifter behandlar vi?</h2>
+      <ul>
+        <li>
+          <strong>Anonymt användar-id</strong> som skapas automatiskt när du öppnar appen första
+          gången. Det är inte kopplat till ditt namn, din e-post eller ditt telefonnummer.
+        </li>
+        <li>
+          <strong>Smeknamn och figur</strong> som du väljer och som syns för de du spelar med.
+        </li>
+        <li>
+          <strong>Åldersbekräftelse</strong> (åldern du har bekräftat, om du har bekräftat någon;
+          aldrig ett födelsedatum).
+        </li>
+        <li>
+          <strong>Inställningar</strong>, till exempel språk, landet du spelar i, ljud och
+          påminnelsetid.
+        </li>
+        <li>
+          <strong>Spelinnehåll</strong>: rum, omgångar, dina svar och dina rapporter om svar under
+          en match.
+        </li>
+        <li>
+          <strong>Gäng</strong>: om du sparar ett gäng eller går med i ett sparar vi gängets namn,
+          att du är medlem och dina matcher, vinster och poäng i gängets tabell. Namnet syns för dem
+          som spelar i gängets rum; tabellen ser bara medlemmarna. Uppgifterna försvinner när du
+          lämnar gänget eller raderar dina data. Gäng finns inte i barnläget.
+        </li>
+        <li>
+          <strong>Spelstatistik</strong>: antal matcher, vinster, poäng och din svit i dagens
+          utmaning, och (visas med Pro) hur ofta du lyckas per kategori, dina ovanligaste godkända
+          svar och dina resultat mot dem du har spelat med.
+        </li>
+        <li>
+          <strong>Svar i dagens utmaning</strong> och din placering på topplistan, för varje land
+          för sig.
+        </li>
+        <li>
+          <strong>Köp och behörigheter</strong>: vilka produkter du har låst upp (till exempel Pro).
+          Själva betalningen sköts av Google Play; vi ser aldrig dina kortuppgifter.
+        </li>
+        <li>
+          <strong>Moderering</strong>: rapporter du skickar eller som gäller dig, med en
+          ögonblicksbild av det rapporterade innehållet (smeknamn, chattrader), samt blockeringar
+          och tystningar du gör.
+        </li>
+        <li>
+          <strong>Medspelare</strong> (bara om du slår på vänlistan): vilka du har spelat med de
+          senaste 30 dagarna.
+        </li>
+        <li>
+          <strong>Anonym användningsstatistik och kraschrapporter</strong> – bara om du har sagt ja.
+          De innehåller aldrig dina svar eller ditt smeknamn.
+        </li>
+        <li id="google">
+          <strong>Google-konto (frivilligt)</strong>: bara om du själv kopplar ett Google-konto för
+          att spara dina framsteg och fortsätta på en ny telefon. Då sparas ditt Google-id, din
+          e-postadress och ditt namn hos Google-inloggningen i Supabase. E-postadressen syns aldrig
+          för andra spelare och används inte för utskick.
+        </li>
+      </ul>
+      <p>
+        Vi samlar <strong>inte</strong> in telefonnummer, kontakter, plats eller reklam-id, och
+        ingen e-postadress om du inte själv kopplar ett Google-konto. Chattmeddelanden skickas
+        direkt till de andra i rummet och <strong>lagras inte</strong> av oss, utom som
+        ögonblicksbild i en rapport (databasleverantörens realtidstjänst raderar varje levererat
+        meddelande automatiskt efter ungefär 3 dagar). Påminnelser är lokala notiser i din telefon;
+        om du tillåter notiser sparar vi en push-token så att vänners rumsinbjudningar når din
+        telefon (stäng av under Inställningar → Inbjudningar från vänner). Appen visar inga
+        annonser.
+      </p>
+
+      <h2 id="andamal">3. Varför och med vilken rättslig grund?</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ändamål</th>
+              <th>Uppgifter</th>
+              <th>Rättslig grund (GDPR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Spara framsteg och fortsätta på en ny telefon (frivilligt)</td>
+              <td>Google-id, e-postadress och namn från ditt Google-konto</td>
+              <td>Avtal (art. 6.1 b) – du ber själv om det</td>
+            </tr>
+            <tr>
+              <td>Att kunna spela: rum, omgångar, poäng, dagens utmaning, profil, statistik</td>
+              <td>Användar-id, smeknamn, figur, inställningar, spelinnehåll, statistik</td>
+              <td>Avtal (art. 6.1 b) – för att leverera spelet du har valt att använda</td>
+            </tr>
+            <tr>
+              <td>Köp och att återställa köp</td>
+              <td>Användar-id, köpta produkter</td>
+              <td>Avtal (art. 6.1 b)</td>
+            </tr>
+            <tr>
+              <td>Trygghet och moderering: filter, rapporter, blockering, avstängning</td>
+              <td>Rapporter, ögonblicksbilder, blockeringar, åldersbekräftelse</td>
+              <td>
+                Berättigat intresse (art. 6.1 f) – att skydda spelare och följa butikernas regler
+              </td>
+            </tr>
+            <tr>
+              <td>Förbättra appen och hitta fel</td>
+              <td>Anonym statistik, kraschrapporter</td>
+              <td>Samtycke (art. 6.1 a) – kan återkallas när som helst i Inställningar</td>
+            </tr>
+            <tr>
+              <td>Vänlista i dagens utmaning</td>
+              <td>Medspelare de senaste 30 dagarna</td>
+              <td>Samtycke (art. 6.1 a)</td>
+            </tr>
+            <tr>
+              <td>Hålla den kostnadsfria tjänsten igång: räkna aktiva spelare per månad</td>
+              <td>Användar-id och vilka månader du har spelat</td>
+              <td>Berättigat intresse (art. 6.1 f) – att hålla oss inom gratisnivåns gränser</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="lagring">4. Hur länge sparar vi uppgifterna?</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Uppgift</th>
+              <th>Sparas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Kopplat Google-konto</td>
+              <td>Så länge kontot finns; raderas när du raderar din data i appen</td>
+            </tr>
+            <tr>
+              <td>Rum, omgångar och svar</td>
+              <td>Raderas 24 timmar efter att matchen är slut; bara summerad statistik sparas</td>
+            </tr>
+            <tr>
+              <td>Chatt</td>
+              <td>
+                Lagras aldrig av oss (förutom i en rapport); realtidstjänsten raderar meddelanden
+                efter ungefär 3 dagar
+              </td>
+            </tr>
+            <tr>
+              <td>Svar i dagens utmaning</td>
+              <td>Dina enskilda svar raderas efter 7 dagar; bara antal per svar sparas</td>
+            </tr>
+            <tr>
+              <td>Rapporter och ögonblicksbilder</td>
+              <td>90 dagar</td>
+            </tr>
+            <tr>
+              <td>Medspelare (vänlista)</td>
+              <td>30 dagar, eller tills du stänger av vänlistan</td>
+            </tr>
+            <tr>
+              <td>Vilka månader du har spelat</td>
+              <td>Innevarande och föregående månad</td>
+            </tr>
+            <tr>
+              <td>Avstängningar och tystningar</td>
+              <td>Tills du väljer "Radera mina data"</td>
+            </tr>
+            <tr>
+              <td>Profil, inställningar, statistik, köp</td>
+              <td>Så länge du använder appen; raderas när du väljer "Radera mina data"</td>
+            </tr>
+            <tr>
+              <td>Raderade konton</td>
+              <td>Helt borttagna inom 30 dagar (oftast direkt)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="mottagare">5. Vem delar vi uppgifter med?</h2>
+      <p>Vi säljer aldrig uppgifter. Vi använder dessa leverantörer (personuppgiftsbiträden):</p>
+      <ul>
+        <li>
+          <strong>Supabase</strong> – databas och servrar för spelet. Data lagras inom EU
+          (Stockholm).
+        </li>
+        <li>
+          <strong>PostHog</strong> (EU) – anonym användningsstatistik, bara med ditt samtycke.
+          IP-adresser sparas inte.
+        </li>
+        <li>
+          <strong>Sentry</strong> – kraschrapporter, bara med ditt samtycke, utan personuppgifter.
+        </li>
+        <li>
+          <strong>RevenueCat</strong> – hanterar köp och kopplar dem till ditt anonyma användar-id.
+          RevenueCat kan behandla uppgifter i USA med skydd enligt EU:s standardavtalsklausuler
+          eller EU–US Data Privacy Framework.
+        </li>
+        <li>
+          <strong>Stripe</strong> – tar emot kortbetalningen om du köper i webbläsarspelet. Stripe
+          får din e-postadress och dina betaluppgifter; vi ser aldrig kortnumret. Stripe kan
+          behandla uppgifter i USA med skydd enligt EU:s standardavtalsklausuler eller EU–US Data
+          Privacy Framework.
+        </li>
+        <li>
+          <strong>Google</strong> (Google Play) – appbutik och betalningar. Google är självständigt
+          ansvarig enligt sina egna villkor.
+        </li>
+        <li>
+          <strong>Google</strong> (inloggning med Google) – bara om du kopplar ett Google-konto.
+          Google bekräftar vem du är och ser att du loggar in i Kubi; Google är självständigt
+          ansvarig enligt sina egna villkor.
+        </li>
+        <li>
+          <strong>Expo och Google</strong> (Expos pushtjänst och Firebase Cloud Messaging) –
+          levererar vänners rumsinbjudningar till din telefon, bara om du tillåter notiser. De får
+          din push-token och notisens text (din väns smeknamn och rumskoden) och kan behandla dem i
+          USA med skydd enligt EU:s standardavtalsklausuler eller EU–US Data Privacy Framework.
+        </li>
+        <li>
+          <strong>GitHub</strong> (GitHub Pages) – visar den här webbsidan. GitHub kan logga
+          IP-adresser för säkerhet; sidan har inga spårare.
+        </li>
+      </ul>
+
+      <p>
+        <strong>Offentliga rum, webbversionen och Club.</strong> I ett offentligt rum spelar du med
+        personer du inte känner: som i alla rum ser de ditt smeknamn, din avatar och, efter varje
+        runda, dina svar. Spelare du blockerar kan inte gå med i de offentliga rum du sitter i.
+        Webbversionen sparar samma uppgifter som appen; webbläsaren sparar din inloggning och dina
+        inställningar i sin lokala lagring på din enhet. Om du prenumererar på Club sparar vi när
+        prenumerationen löper ut, så att den slutar i tid; uppgiften raderas med ditt konto.
+      </p>
+
+      <h2 id="barn">6. Barn och unga</h2>
+      <p>
+        Barn kan spela Kubi, i barnläge. Barnläget gäller om du är yngre än åldern då du själv får
+        samtycka till behandling av personuppgifter i landet du spelar i – 13 år i Sverige, 15 eller
+        16 år i andra länder – eller om du inte har svarat på åldersfrågan. Vi frågar med två
+        knappar och sparar bara åldern du bekräftar, aldrig ett födelsedatum.
+      </p>
+      <p>
+        I barnläget är fri chatt och offentliga rum avstängda för din profil, du ser bara
+        snabbfraser från andra, och anonym statistik och felrapporter är alltid avstängda. Du har
+        heller inga vänner eller inbjudningar från vänner i appen, vi sparar ingen adress för
+        push-notiser, andra ser dig inte i dagens topplista, och butiken och koppling till
+        Google-konto är stängda. Vi gör ingen profilering och visar ingen reklam. En vårdnadshavare
+        kan när som helst be oss radera ett barns uppgifter.
+      </p>
+
+      <h2 id="rattigheter">7. Dina rättigheter</h2>
+      <ul>
+        <li>
+          <strong>Se och flytta din data:</strong> Inställningar → "Exportera mina data" ger dig all
+          din data som en fil.
+        </li>
+        <li><strong>Rätta:</strong> ändra smeknamn och figur när du vill.</li>
+        <li>
+          <strong>Radera:</strong> Inställningar → "Radera mina data" tar bort din profil,
+          statistik, sparade listor och rapporter du skickat.
+        </li>
+        <li>
+          <strong>Återkalla samtycke:</strong> stäng av "Anonym statistik" i Inställningar. Det
+          påverkar inte det som redan skickats lagligt.
+        </li>
+        <li><strong>Invända</strong> mot behandling som bygger på berättigat intresse.</li>
+        <li>
+          <strong>Klaga</strong> hos Integritetsskyddsmyndigheten (IMY), imy.se, om du tycker att vi
+          gör fel.
+        </li>
+      </ul>
+      <p>Mejla <a href="mailto:info@nytta-ai.se">info@nytta-ai.se</a> om du har frågor.</p>
+
+      <h2 id="sakerhet">8. Säkerhet</h2>
+      <p>
+        All trafik är krypterad. Varje tabell i databasen skyddas med åtkomstregler, så att spelare
+        bara ser det de får se. Rumslösenord sparas bara som hash. Nycklar och hemligheter finns
+        aldrig i appen.
+      </p>
+
+      <h2 id="andringar">9. Ändringar</h2>
+      <p>
+        Vi uppdaterar policyn när appen ändras och ändrar då datum och version här. Större ändringar
+        visar vi i appen.
+      </p>
+    </main>
+    <footer><a href="villkor.html">Användarvillkor</a> · <a href="./">Kubi</a></footer>
+  </body>
+</html>
